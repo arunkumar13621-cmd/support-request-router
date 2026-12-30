@@ -1,0 +1,152 @@
+{
+  "checks": {
+    "train_rows": 10003,
+    "test_rows": 3080,
+    "repeats_removed": 31,
+    "also_in_test_removed": 25,
+    "fit": 8454,
+    "valid": 1493,
+    "test": 3080
+  },
+  "models": {
+    "Logistic regression, words": {
+      "valid_accuracy": 0.8861352980576022,
+      "threshold": 0.7219005242454511,
+      "test_accuracy": 0.8951298701298701,
+      "test_accuracy_ci": [
+        0.8847402597402597,
+        0.9055194805194805
+      ],
+      "team_accuracy": 0.9672077922077922,
+      "auto_share": 0.7516233766233766,
+      "auto_accuracy": 0.9796976241900648,
+      "auto_accuracy_ci": [
+        0.9732181425485961,
+        0.9853131749460043
+      ],
+      "auto_team_accuracy": 0.9969762419006479,
+      "off_topic_auto_share": 0.042
+    },
+    "Logistic regression, word pieces": {
+      "valid_accuracy": 0.898861352980576,
+      "threshold": 0.656061837292693,
+      "test_accuracy": 0.9042207792207793,
+      "test_accuracy_ci": [
+        0.8938311688311689,
+        0.9149350649350649
+      ],
+      "team_accuracy": 0.9720779220779221,
+      "auto_share": 0.8152597402597402,
+      "auto_accuracy": 0.972520908004779,
+      "auto_accuracy_ci": [
+        0.9661489446435683,
+        0.9788928713659897
+      ],
+      "auto_team_accuracy": 0.9948227797690163,
+      "off_topic_auto_share": 0.043
+    },
+    "Neural network, start 1": {
+      "valid_accuracy": 0.9048894842598795,
+      "threshold": 0.6282345652580261,
+      "test_accuracy": 0.9204545454545454,
+      "test_accuracy_ci": [
+        0.9110308441558442,
+        0.9301948051948052
+      ],
+      "team_accuracy": 0.9766233766233766,
+      "auto_share": 0.8126623376623376,
+      "auto_accuracy": 0.9740311626048741,
+      "auto_accuracy_ci": [
+        0.9676388333999201,
+        0.9800239712345186
+      ],
+      "auto_team_accuracy": 0.9968038353975229,
+      "off_topic_auto_share": 0.038
+    },
+    "Neural network, start 2": {
+      "valid_accuracy": 0.9015405224380442,
+      "threshold": 0.6022157073020935,
+      "test_accuracy": 0.9152597402597402,
+      "test_accuracy_ci": [
+        0.9055194805194805,
+        0.925
+      ],
+      "team_accuracy": 0.9743506493506493,
+      "auto_share": 0.8217532467532468,
+      "auto_accuracy": 0.9723429474516001,
+      "auto_accuracy_ci": [
+        0.9656262346898459,
+        0.978664559462663
+      ],
+      "auto_team_accuracy": 0.9936783879889372,
+      "off_topic_auto_share": 0.038
+    },
+    "Neural network, start 3": {
+      "valid_accuracy": 0.9008707300736771,
+      "threshold": 0.7228424549102783,
+      "test_accuracy": 0.9155844155844156,
+      "test_accuracy_ci": [
+        0.9055194805194805,
+        0.9256493506493506
+      ],
+      "team_accuracy": 0.9766233766233766,
+      "auto_share": 0.7672077922077922,
+      "auto_accuracy": 0.9801100296233601,
+      "auto_accuracy_ci": [
+        0.9746085484553534,
+        0.9856115107913669
+      ],
+      "auto_team_accuracy": 0.9966144731273805,
+      "off_topic_auto_share": 0.027
+    }
+  },
+  "chosen": "Neural network, start 1",
+  "gain_over_simple": 0.016233766233766232,
+  "gain_ci": [
+    0.008766233766233766,
+    0.023376623376623377
+  ],
+  "top_mistakes": [
+    [
+      "balance_not_updated_after_bank_transfer",
+      "transfer_not_received_by_recipient",
+      6
+    ],
+    [
+      "fiat_currency_support",
+      "exchange_via_app",
+      4
+    ],
+    [
+      "why_verify_identity",
+      "unable_to_verify_identity",
+      4
+    ],
+    [
+      "pending_transfer",
+      "transfer_not_received_by_recipient",
+      4
+    ],
+    [
+      "pending_transfer",
+      "balance_not_updated_after_bank_transfer",
+      4
+    ],
+    [
+      "top_up_failed",
+      "top_up_reverted",
+      4
+    ],
+    [
+      "card_arrival",
+      "card_delivery_estimate",
+      3
+    ],
+    [
+      "pin_blocked",
+      "get_physical_card",
+      3
+    ]
+  ],
+  "seconds": 211
+}
